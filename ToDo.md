@@ -11,18 +11,23 @@ Tracing
   trace both 32/64 bits applications.
 
 * Allow clamping to a GL version or a number of extensions.
+  * https://github.com/apitrace/apitrace/tree/clamp
 
-* Put (de)compression in a separate thread.
+* Put (de)compression in a separate thread
+  * https://github.com/apitrace/apitrace/tree/threaded-trace
 
 * Trace TSCs
+  * https://github.com/apitrace/apitrace/tree/timing-trace
 
 * Trace window sizes somehow
+  * https://github.com/apitrace/apitrace/issues/59
 
 * Allow to distinguish between the calls really done by the program, vs the
   fakes one necessary to retrace correctly.
 
 * Start tracing on demand (e.g., key-press, or by frame no), emitting calls
   that recreate all current state.
+  * https://github.com/apitrace/apitrace/issues/31
 
 * Add option to include call stack frames in the trace.
 
@@ -42,14 +47,16 @@ Retracing
 * Leverage `ARB_debug_output` where available.
 
 * D3D support.
-
+  * https://github.com/apitrace/apitrace/tree/d3dretrace
 
 GUI
 ---
 
 * Timeline view.
+  * https://github.com/apitrace/apitrace/issues/3
 
 * Visualize meshes in draw commands.
+  * https://github.com/apitrace/apitrace/issues/2
 
 * Breakpointing and step-by-step debugging.
 
@@ -111,17 +118,21 @@ Other
 -----
 
 * Side-by-side trace diffing; either as a separate tool on or the GUI.
+  * https://github.com/apitrace/apitrace/blob/master/scripts/tracediff.py
 
 * Ability to extract just a single frame from a trace, and all previous calls
   that contributed to it:
 
   * via a state tracker (i.e., knowledge of how calls affect the state);
 
+    * http://git.cworth.org/git/apitrace/shortlog/refs/heads/apitrace-trim
+
   * or by leveragine retrace, dumping the calls to emit all state at beginning
     of the frame.
 
 
-See also:
+See also
+--------
 
 * [open issues on github](https://github.com/apitrace/apitrace/issues)
 
