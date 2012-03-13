@@ -5,3 +5,5 @@ Welcome to the apitrace wiki!
 Application specific instructions:
 
 * [Google Chrome/Chromium](wiki/GoogleChrome)
+
+* [Unigine Heaven](wiki/UnigineHeaven)
