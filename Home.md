@@ -1,3 +1,7 @@
 Welcome to the apitrace wiki!
 
-* [Things To Do](ToDo)
+* [To-do list](ToDo)
+
+Application specific instructions:
+
+* [Google Chrome/Chromium]](GoogleChrome)
