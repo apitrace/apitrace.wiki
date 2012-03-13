@@ -6,8 +6,8 @@ chrome options that help with this: `--temp-profile`, `--user-data-dir`, `--sing
 
 This will trace GL:
 
-    apitrace trace  --api gl chromium --temp-profile --ignore-gpu-blacklist http://webglsamples.googlecode.com/hg/field/field.html
+    apitrace trace --api gl chromium --temp-profile --ignore-gpu-blacklist http://webglsamples.googlecode.com/hg/field/field.html
 
 This will trace EGL:
 
-    apitrace trace  --api egl chromium --temp-profile --user-gl=egl --ignore-gpu-blacklist http://webglsamples.googlecode.com/hg/field/field.html
+    apitrace trace --api egl chromium --temp-profile --user-gl=egl --ignore-gpu-blacklist http://webglsamples.googlecode.com/hg/field/field.html
