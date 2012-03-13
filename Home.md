@@ -4,4 +4,4 @@ Welcome to the apitrace wiki!
 
 Application specific instructions:
 
-* [Google Chrome/Chromium]](GoogleChrome)
+* [Google Chrome/Chromium](GoogleChrome)
