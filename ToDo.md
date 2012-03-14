@@ -7,6 +7,10 @@ Things To Do
 Tracing
 -------
 
+* Consider using Snappy framing format
+  * http://code.google.com/p/snappy/issues/detail?id=34
+  * http://code.google.com/p/snappy/source/browse/trunk/framing_format.txt
+
 * Better multi-arch support on Windows/Linux -- allow one set of binaries to
   trace both 32/64 bits applications.
 
