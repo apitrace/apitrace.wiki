@@ -7,7 +7,10 @@ Things To Do
 Tracing
 -------
 
-* Consider using Snappy framing format
+* Consider using LZ4:
+  * http://code.google.com/p/lz4/
+
+* Consider switching to standard Snappy framing format:
   * http://code.google.com/p/snappy/issues/detail?id=34
   * http://code.google.com/p/snappy/source/browse/trunk/framing_format.txt
 
