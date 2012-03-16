@@ -1,5 +1,5 @@
-Tracing Google Chrome/Chromium
-==============================
+App - Google Chrome/Chromium
+============================
 
 Google Chrome/Chromium does a lot of inter-process comunnication, so it is important to ensure that the renderer process is forked from the right parent and actually gets the LD_PRELOAD environment variable. There are some
 chrome options that help with this: `--temp-profile`, `--user-data-dir`, `--single-process`.
