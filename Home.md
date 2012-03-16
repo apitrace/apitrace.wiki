@@ -1,9 +1,6 @@
 Welcome to the apitrace wiki!
 
-* [To-do list](wiki/ToDo)
+* [To-do lists](wiki/ToDo)
 
-Application specific instructions:
+* [Application specific instructions](wiki/App)
 
-* [Google Chrome/Chromium](wiki/GoogleChrome)
-
-* [Unigine Heaven](wiki/UnigineHeaven)
