@@ -2,8 +2,14 @@ To Do - Miscellaneous
 =====================
 
 
-* Side-by-side trace diffing; either as a separate tool on or the GUI.
-  * https://github.com/apitrace/apitrace/blob/master/scripts/tracediff.py
+* Rewrite tracediff in C++:
+  * http://code.google.com/p/google-diff-match-patch/
+  * http://code.google.com/p/dtl-cpp/
+  * http://www.ioplex.com/~miallen/libmba/dl/src/diff.c
+  * http://bouillon.math.usu.ru/index.html%3Fp=118.html
+  * http://stackoverflow.com/questions/1451694/is-there-a-way-to-diff-files-from-c
+  * http://stackoverflow.com/questions/805626/diff-algorithm
+  * http://c2.com/cgi/wiki?DiffAlgorithm
 
 * Ability to extract just a single frame from a trace, and all previous calls
   that contributed to it:
