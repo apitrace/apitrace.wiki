@@ -16,5 +16,4 @@ To Do - Retracing
 
 * Leverage `ARB_debug_output` where available.
 
-* D3D support.
-  * https://github.com/apitrace/apitrace/tree/d3dretrace
+* Complete D3D support.
