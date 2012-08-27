@@ -50,4 +50,5 @@ To Do - CLI
 
 * Add an "apitrace git-bisect-helper" for calling from git-bisect.
 
+* Add a histogram feature to show the number of calls to each GL function.  Sort the output from most-called to least-called.
 
