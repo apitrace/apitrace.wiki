@@ -2,7 +2,9 @@ To Do - CLI
 ===========
 
 * Add retrace     Replay all the calls in a trace
+
 * Add dump-state  Output the OpenGL state in JSON format
+
 * Add dump-images Create image files for each frame/drawing operation of a trace
 
 * Add some common command-line options:
@@ -50,5 +52,6 @@ To Do - CLI
 
 * Add an "apitrace git-bisect-helper" for calling from git-bisect.
 
-* Add a histogram feature to show the number of calls to each GL function.  Sort the output from most-called to least-called.
+* Add a histogram feature to show the number of calls to each GL function.
+  Sort the output from most-called to least-called.
 
