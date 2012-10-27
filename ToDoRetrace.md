@@ -12,8 +12,4 @@ To Do - Retracing
 
 * Respect multiple context sharing of the traces.
 
-* Support multiple threads
-
-* Leverage `ARB_debug_output` where available.
-
 * Complete D3D support.
