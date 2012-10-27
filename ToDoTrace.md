@@ -23,9 +23,6 @@ To Do - Tracing
 * Put (de)compression in a separate thread
   * https://github.com/apitrace/apitrace/tree/threaded-trace
 
-* Trace TSCs
-  * https://github.com/apitrace/apitrace/tree/timing-trace
-
 * Trace window sizes somehow
   * https://github.com/apitrace/apitrace/issues/59
 
