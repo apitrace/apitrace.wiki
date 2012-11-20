@@ -1,9 +1,13 @@
 DirectX SDK
 ===========
 
-* Latest:
+* Latest headers now in Windows SDK:
 
-  * http://msdn.microsoft.com/en-us/directx/default.aspx
+  * http://msdn.microsoft.com/en-gb/library/windows/desktop/ee663275(v=vs.85).aspx
+
+* Last standalone SDK: Jun 2010
+
+  * http://www.microsoft.com/en-gb/download/details.aspx?id=6812
 
 * Last to include D3D8 headers and libraries: August 2007
 
