@@ -1,11 +1,7 @@
 To Do - CLI
 ===========
 
-* Add retrace     Replay all the calls in a trace
-
 * Add dump-state  Output the OpenGL state in JSON format
-
-* Add dump-images Create image files for each frame/drawing operation of a trace
 
 * Add some common command-line options:
 
@@ -42,7 +38,7 @@ To Do - CLI
 
 * Add some retrace-specific options (-b, -db, -sb, -v)
 
-* Add some trime-specific options (--every={draw,framebuffer,frame})
+* Add some trim-specific options (--every={draw,framebuffer,frame})
 
 * Accept a filename for --calls or --functions (to use the same calls
   or functions as present in a trace dump).
