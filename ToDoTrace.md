@@ -14,9 +14,6 @@ To Do - Tracing
 * Better multi-arch support on Windows/Linux -- allow one set of binaries to
   trace both 32/64 bits applications.
 
-* Trace via DLL injection on Window:
-  * https://github.com/apitrace/inject
-
 * Allow clamping to a GL version or a number of extensions.
   * https://github.com/apitrace/apitrace/tree/clamp
 
