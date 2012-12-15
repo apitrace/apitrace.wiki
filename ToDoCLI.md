@@ -36,12 +36,7 @@ To Do - CLI
        4,10-20/2  A comma separated list of any of the above range
                   specifications, specifying the union of the ranges.
 
-* Add some retrace-specific options (-b, -db, -sb, -v)
-
 * Add some trim-specific options (--every={draw,framebuffer,frame})
-
-* Accept a filename for --calls or --functions (to use the same calls
-  or functions as present in a trace dump).
 
 * Add an "apitrace bisect" for trimming down a trace based on user
   input at each stage.

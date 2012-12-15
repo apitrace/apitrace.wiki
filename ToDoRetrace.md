@@ -11,5 +11,3 @@ To Do - Retracing
   detect single/double buffer visuals.
 
 * Respect multiple context sharing of the traces.
-
-* Complete D3D support.
