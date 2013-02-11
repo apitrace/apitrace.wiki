@@ -18,7 +18,7 @@ To Do - Miscellaneous
 
     * http://git.cworth.org/git/apitrace/shortlog/refs/heads/apitrace-trim
 
-  * or by leveraging retrace, dumping the calls to emit all state at beginning
+  * or by leveraging replay, dumping the calls to emit all state at beginning
     of the frame.
 
 
