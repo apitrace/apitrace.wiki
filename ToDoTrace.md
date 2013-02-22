@@ -24,7 +24,7 @@ To Do - Tracing
   * https://github.com/apitrace/apitrace/issues/59
 
 * Allow to distinguish between the calls really done by the program, vs the
-  fakes one necessary to retrace correctly.
+  fakes one necessary to replay correctly.
 
 * Start tracing on demand (e.g., key-press, or by frame no), emitting calls
   that recreate all current state.

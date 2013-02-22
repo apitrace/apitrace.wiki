@@ -4,7 +4,7 @@ To Do Lists
 
 * [Tracing](ToDoTrace)
 
-* [Retracing](ToDoRetrace)
+* [Replaying](ToDoReplay)
 
 * [GUI](ToDoGUI)
 
