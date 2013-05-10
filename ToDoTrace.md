@@ -2,8 +2,6 @@ To Do - Tracing
 ===============
 
 
-* Make [EXT_texture_from_pixmap](http://www.opengl.org/registry/specs/EXT/texture_from_pixmap.txt) traces replayable, by emiting a fake glTexImage2D calls on glXBindTexImageEXT calls
-
 * Consider using LZ4:
   * http://code.google.com/p/lz4/
 
