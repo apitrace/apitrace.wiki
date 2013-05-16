@@ -7,17 +7,17 @@ This is only known to work on Windows 7.
 
 * Stop dwm.exe:
 
-    net stop uxsms
+        net stop uxsms
 
 * Start dwm.exe
 
-    net start uxsms
+        net start uxsms
 
 * Determine the Dwm.exe process ID via Task Manager
 
 * Inject the DXGI trace DLL into dwm.exe (you need an apitrace build that matches your windows build)
 
-    bin\inject.exe lib\wrappers\dxgitrace.dll dwm-process-id
+        bin\inject.exe lib\wrappers\dxgitrace.dll dwm-process-id
 
 * Switch to an Aero theme
 
@@ -36,4 +36,4 @@ Currently, d3dretrace will show some warnings when replaying the trace:
     ID3D10RenderTargetView::Release(this = 0x1f8c580) = 0
     32366: warning: unknown object 0x1f8c580
 
-There should be benign.
+These should be benign.
