@@ -28,8 +28,5 @@ To Do - Tracing
   that recreate all current state.
   * https://github.com/apitrace/apitrace/issues/31
 
-* Add option to include call stack frames in the trace.
-  * http://stackoverflow.com/questions/77005/how-to-generate-a-stacktrace-when-my-gcc-c-app-crashes
-
 * Trace the internal GL calls done by GLU on Mac OS X & Windows.
-
+  * Consider using DYLD_INTERPOSE.
