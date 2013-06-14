@@ -1,6 +1,3 @@
-App - Desktop Window Manager (DWM)
-==================================
-
 This is only known to work on Windows 7.
 
 * Switch to Windows 7 Basic theme.

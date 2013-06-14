@@ -1,7 +1,3 @@
-App - Steam Games
-=================
-
-
 Linux
 -----
 

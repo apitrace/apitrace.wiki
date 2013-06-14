@@ -2,8 +2,10 @@ Application specific instructions
 =================================
 
 
-* [Google Chrome/Chromium](AppGoogleChrome)
+* Android Emulator -- sames as [[Unigine Heaven]]
 
-* [Unigine Heaven](AppUnigineHeaven)
+* [[Desktop Window Manager]]
 
-* Android Emulator -- sames as [Unigine Heaven](AppUnigineHeaven)
+* [[Google Chrome Browser]]
+
+* [[Unigine Heaven]]
