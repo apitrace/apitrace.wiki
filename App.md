@@ -8,4 +8,6 @@ Application specific instructions
 
 * [[Google Chrome Browser]]
 
+* [[Google Earth]]
+
 * [[Unigine Heaven]]
