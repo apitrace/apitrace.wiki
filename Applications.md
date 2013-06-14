@@ -1,7 +1,3 @@
-Application specific instructions
-=================================
-
-
 * Android Emulator -- sames as [[Unigine Heaven]]
 
 * [[Desktop Window Manager]]
