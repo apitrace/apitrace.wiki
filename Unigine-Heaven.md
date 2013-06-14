@@ -1,3 +1,6 @@
+Linux
+-----
+
 Using `LD_PRELOAD` with Unigine Heaven results in a
 [symbol clash](https://github.com/apitrace/apitrace/issues/5#issuecomment-1025742).
 
