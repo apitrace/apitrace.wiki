@@ -1,6 +1,3 @@
-DirectX SDK
-===========
-
 * Latest headers now in Windows SDK:
 
   * http://msdn.microsoft.com/en-gb/library/windows/desktop/ee663275(v=vs.85).aspx
