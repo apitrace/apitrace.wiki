@@ -3,8 +3,6 @@ Linux
 
 * Build a 32bit version of apitrace as described in the [build instructions](https://github.com/apitrace/apitrace/blob/master/INSTALL.markdown#linux--mac-os-x)
 
-* Disable the overlay by unticking _Settings_ > _In-Game Settings_ > _Enable Steam Community In-Game_.
-
 * Ensure you have no instance of steam client running.
 
 * Invoke the Steam client as 
@@ -20,12 +18,9 @@ Linux
   because `ld.so` fails to preload the 32-bits `glxtrace.so` into 64-bits
   `sh`/`bash` processes, but these messages are harmless and can be ignored.
 
-<!--
-Steam client also uses a LD_PRELOAD shared object to overlay information on top
-of the games.  With top of master, apitrace should not crash with the overlay,
-but it won't capture it properly neither.  To avoid the overlay altogother
-disable "Settings" > "In-Game Settings" > "Enable Steam Community In-Game".  To
-capture the overlay rendering you must use the alternative injection mechanism
-of using LD_LIBRARY_PATH, as described on the [README](https://github.com/apitrace/apitrace/blob/master/README.markdown#linux).
--->
 
+The Steam client uses a [LD_PRELOAD shared object](http://lists.freedesktop.org/archives/apitrace/2013-March/000575.html) to overlay information on top of the games.  With top of master, apitrace should no longer crash with the overlay, but it will not capture it out of the box neither:
+
+* To avoid the overlay completely, disable _Settings_ > _In-Game Settings_ > _Enable Steam Community In-Game_.
+
+* To capture the overlay rendering you must use the alternative injection mechanism of using `LD_LIBRARY_PATH`, as described on the [README](https://github.com/apitrace/apitrace/blob/master/README.markdown#linux).
