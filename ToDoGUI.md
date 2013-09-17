@@ -1,8 +1,6 @@
 To Do - GUI
 ===========
 
-* Visualize images in their full precision (especially HDR textures and depth-stencil buffers)
-
 * Visualize meshes in draw commands.
   * https://github.com/apitrace/apitrace/issues/2
 
