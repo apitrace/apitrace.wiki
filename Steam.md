@@ -10,6 +10,8 @@ Linux
         DEBUGGER="apitrace trace" steam steam://rungameid/12345
 
   where 12345 should be replaced with the appropriate steam app id for the game.
+  It can sometimes be found in `~/.local/share/Steam/steamapps/common/game_name/steam_appid.txt`
+  Otherwise, use the number from the Steam Store URL of the game.
 
   On 64-bits distributions there might be a few messages like
 
