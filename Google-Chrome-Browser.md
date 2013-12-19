@@ -9,7 +9,6 @@ This will trace GL:
     apitrace trace \
         --api gl \
       chromium \
-        --temp-profile \
         --ignore-gpu-blacklist \
         http://webglsamples.googlecode.com/hg/field/field.html
 
@@ -18,7 +17,6 @@ This will trace EGL:
     apitrace trace \
         --api egl \
       chromium \
-        --temp-profile \
         --use-gl=egl \
         --ignore-gpu-blacklist \
         http://webglsamples.googlecode.com/hg/field/field.html
