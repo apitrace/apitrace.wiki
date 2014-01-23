@@ -1,7 +1,14 @@
 To Do - CLI
 ===========
 
-* Add dump-state  Output the OpenGL state in JSON format
+* Rewrite tracediff in C++:
+  * http://code.google.com/p/google-diff-match-patch/
+  * http://code.google.com/p/dtl-cpp/
+  * http://www.ioplex.com/~miallen/libmba/dl/src/diff.c
+  * http://bouillon.math.usu.ru/index.html%3Fp=118.html
+  * http://stackoverflow.com/questions/1451694/is-there-a-way-to-diff-files-from-c
+  * http://stackoverflow.com/questions/805626/diff-algorithm
+  * http://c2.com/cgi/wiki?DiffAlgorithm
 
 * Add some common command-line options:
 
@@ -45,4 +52,3 @@ To Do - CLI
 
 * Add a histogram feature to show the number of calls to each GL function.
   Sort the output from most-called to least-called.
-
