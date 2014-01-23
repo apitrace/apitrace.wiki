@@ -9,5 +9,3 @@ To Do - Replaying
 
 * Use visuals that best match those used in the trace; specially auto
   detect single/double buffer visuals.
-
-* Respect multiple context sharing of the traces.
