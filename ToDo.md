@@ -10,8 +10,6 @@ To Do Lists
 
 * [CLI](ToDoCLI)
 
-* [Miscellaneous](ToDoMisc)
-
 
 See also:
 
