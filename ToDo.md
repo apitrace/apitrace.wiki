@@ -17,4 +17,4 @@ See also:
 
 * _Known issues_ on [BUGS.markdown](https://github.com/apitrace/apitrace/blob/master/BUGS.markdown)
 
-* `FIXME`, `TODO`, and `XXX` comments on the source code.
+* [`FIXME`](https://github.com/apitrace/apitrace/search?q=FIXME), [`TODO`](https://github.com/apitrace/apitrace/search?q=TODO), and [`XXX`](https://github.com/apitrace/apitrace/search?q=XXX) comments on the source code.
