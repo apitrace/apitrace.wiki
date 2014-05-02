@@ -8,3 +8,5 @@ To Do - Replaying
 
 * Use visuals that best match those used in the trace; specially auto
   detect single/double buffer visuals.
+
+* Throttle errors, to avoid issues like #234 
