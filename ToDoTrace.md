@@ -29,4 +29,4 @@ To Do - Tracing
   * https://github.com/apitrace/apitrace/issues/31
 
 * Trace the internal GL calls done by GLU on Mac OS X & Windows.
-  * Consider using DYLD_INTERPOSE.
+  * Consider using [DYLD_INTERPOSE](http://www.opensource.apple.com/source/dyld/dyld-239.4/include/mach-o/dyld-interposing.h).
