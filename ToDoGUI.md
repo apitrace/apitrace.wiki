@@ -16,7 +16,7 @@ To Do - GUI
   * graphs of per frame:
     * primitives/draw calls counts (all different draw call types in frame added together)
     * state changes
-    * shader creations & changes
+    * shader changes (with indications for frames that also create shaders)
     * resource copies & creations
     * texture upload amounts
     * etc
