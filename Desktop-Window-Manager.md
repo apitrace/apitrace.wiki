@@ -34,3 +34,5 @@ Currently, d3dretrace will show some warnings when replaying the trace:
     32366: warning: unknown object 0x1f8c580
 
 These should be benign.
+
+Besides above method desktop windows manager can also be disabled via editing “Desktop Window Manager Session Manager” service in service manager. It can be opened by pressing start + r key then enter "service.msc" without quotes. Detailed instructions on how to do that can be found via googling it or here on help article on [dwm.exe](http://blog.comlog.in/what-is-dwm-exe-why-it-is-running-high-cpu-usage/) process.
