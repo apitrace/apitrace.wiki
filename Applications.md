@@ -9,3 +9,5 @@
 * [[Steam]]
 
 * [[Unigine Heaven]]
+
+* [[WINE]]
