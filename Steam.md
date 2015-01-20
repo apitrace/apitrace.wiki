@@ -1,7 +1,8 @@
 Linux
 -----
 
-* Build a 32bit version of apitrace as described in the [build instructions](https://github.com/apitrace/apitrace/blob/master/INSTALL.markdown#linux--mac-os-x)
+* Build a 32bit version of apitrace as described in the [build
+  instructions](https://github.com/apitrace/apitrace/blob/master/docs/INSTALL.markdown#linux)
 
 * Ensure you have no instance of steam client running.
 
@@ -25,4 +26,6 @@ The Steam client uses a [LD_PRELOAD shared object](http://lists.freedesktop.org/
 
 * To avoid the overlay completely, disable _Settings_ > _In-Game Settings_ > _Enable Steam Community In-Game_.
 
-* To capture the overlay rendering you must use the alternative injection mechanism of using `LD_LIBRARY_PATH`, as described on the [README](https://github.com/apitrace/apitrace/blob/master/README.markdown#linux).
+* To capture the overlay rendering you must use the alternative injection
+  mechanism of using `LD_LIBRARY_PATH`, as described
+  [here](https://github.com/apitrace/apitrace/blob/master/docs/USAGE.markdown#linux).
