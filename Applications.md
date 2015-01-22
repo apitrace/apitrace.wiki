@@ -1,4 +1,4 @@
-* Android Emulator -- sames as [[Unigine Heaven]]
+* Android Emulator -- same as [[Unigine Heaven]]
 
 * [[Desktop Window Manager]]
 
