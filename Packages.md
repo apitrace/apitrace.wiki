@@ -1,7 +1,6 @@
 Packages
 ========
 
-
 * Debian
 
   * https://github.com/hramrach/apitrace/tree/debian
