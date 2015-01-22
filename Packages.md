@@ -2,14 +2,15 @@ Packages
 ========
 
 
-Debian
-------
+* Debian
 
-- https://github.com/hramrach/apitrace/tree/debian
+  * https://github.com/hramrach/apitrace/tree/debian
 
-- https://code.launchpad.net/~ted/apitrace/ubuntu
+  * http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=636679
 
-- https://bugs.launchpad.net/ubuntu/+bug/813848
+* Ubuntu
 
-- http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=636679
+  * https://launchpad.net/ubuntu/+source/apitrace
+
+
 
