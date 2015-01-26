@@ -1,6 +1,8 @@
 To Do - GUI
 ===========
 
+* See also https://github.com/apitrace/apitrace/labels/GUI
+
 * Visualize meshes in draw commands.
   * https://github.com/apitrace/apitrace/issues/2
 
