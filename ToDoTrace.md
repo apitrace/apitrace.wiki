@@ -12,9 +12,6 @@ To Do - Tracing
 * Better multi-arch support on Windows/Linux -- allow one set of binaries to
   trace both 32/64 bits applications.
 
-* Allow clamping to a GL version or a number of extensions.
-  * https://github.com/apitrace/apitrace/tree/clamp
-
 * Put (de)compression in a separate thread
   * https://github.com/apitrace/apitrace/tree/threaded-trace
 
