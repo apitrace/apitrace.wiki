@@ -8,14 +8,17 @@ It's possible to use the Windows 32-bits binaries of apitrace inside WINE to cap
  
 However a straightforward invocation of `apitrace trace` will _not_ work.
 
-    $ WINEDEBUG=+debugstr wine ~/projects/apitrace/build/mingw32/apitrace.exe trace -a d3d9 -v tri.exe
+    $ export WINEDEBUG=+debugstr
+    $ wine ~/projects/apitrace/build/mingw32/apitrace.exe trace -a d3d9 -v tri.exe
     info: found Z:\home\jfonseca\projects\apitrace\build\mingw32\wrappers\d3d9.dll
     inject Z:\home\jfonseca\projects\apitrace\build\mingw32\wrappers\d3d9.dll tri.exe
     warning: Z:\home\jfonseca\projects\apitrace\build\mingw32\wrappers\d3d9.dll was never used: application probably does not use this API
 
 It's necessary to to tell WINE to load the wrapper `d3d9.dll` natively, instead of replacing it with WINE's built-in implementation via the `WINEDLLOVERRIDES` environment variable
 
-    $ WINEDLLOVERRIDES='Z:\home\jfonseca\projects\apitrace\build\mingw32\wrappers\d3d9.dll=n' WINEDEBUG=+debugstr wine ~/projects/apitrace/build/mingw32/apitrace.exe trace -a d3d9 -v tri.exe
+    $ export WINEDEBUG=+debugstr
+    $ export WINEDLLOVERRIDES='Z:\home\jfonseca\projects\apitrace\build\mingw32\wrappers\d3d9.dll=n'
+    $ wine ~/projects/apitrace/build/mingw32/apitrace.exe trace -a d3d9 -v tri.exe
     info: found Z:\home\jfonseca\projects\apitrace\build\mingw32\wrappers\d3d9.dll
     inject Z:\home\jfonseca\projects\apitrace\build\mingw32\wrappers\d3d9.dll tri.exe
     apitrace: loaded into Z:\home\jfonseca\projects\apitrace\tests\build\mingw32\apps\d3d9\tri.exe
