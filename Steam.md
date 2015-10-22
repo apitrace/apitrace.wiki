@@ -1,5 +1,4 @@
-Linux
------
+# Linux
 
 * Build a 32bit version of apitrace as described in the [build
   instructions](https://github.com/apitrace/apitrace/blob/master/docs/INSTALL.markdown#linux)
@@ -29,3 +28,11 @@ The Steam client uses a [LD_PRELOAD shared object](http://lists.freedesktop.org/
 * To capture the overlay rendering you must use the alternative injection
   mechanism of using `LD_LIBRARY_PATH`, as described
   [here](https://github.com/apitrace/apitrace/blob/master/docs/USAGE.markdown#linux).
+
+# Windows
+
+Most games spawn `steam.exe` client to verify user has entitlement to run the game, which then spawns back the application main executable.  But if the Steam client is already running, it will just use the existing process, and apitrace DLLs will fail to inject.
+
+So in order to trace correctly, it is imperative to terminate the Steam client (ie., right-click on the Steam icon on the notification area and chose Exit), immediately _before_ and _after_ tracing, to ensure that apitrace DLLs get injected, and then removed.
+
+It's also a good idea to disable the Steam Overlay in the Steam client settings.
