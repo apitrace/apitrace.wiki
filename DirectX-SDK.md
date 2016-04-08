@@ -10,9 +10,9 @@
 
   * http://www.microsoft.com/downloads/details.aspx?familyid=529F03BE-1339-48C4-BD5A-8506E5ACF571
 
-Older versions are only available as MSDN Subscriber Downloads:
+* Older versions are only available as MSDN Subscriber Downloads:
 
-  * http://blogs.msdn.com/b/chuckw/archive/2012/08/22/directx-sdk-s-of-a-certain-age.aspx
+  * https://blogs.msdn.microsoft.com/chuckw/2012/08/21/directx-sdks-of-a-certain-age/
   * _MSDN Subscriber Downloads_ > _Tools and Resources_ > _DirectX SDK and DDKs_
 
 * Last to include D3DX and D3DX8 library: October 2004
