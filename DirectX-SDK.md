@@ -8,7 +8,7 @@
 
 * Last to include D3D8 headers and libraries: August 2007
 
-  * http://www.microsoft.com/downloads/details.aspx?familyid=529F03BE-1339-48C4-BD5A-8506E5ACF571
+  * https://www.microsoft.com/en-gb/download/details.aspx?id=13287
 
 * Older versions are only available as MSDN Subscriber Downloads:
 
