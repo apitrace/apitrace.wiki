@@ -24,7 +24,7 @@ This will trace EGL:
 Windows
 -------
 
-See http://www.chromium.org/developers/how-tos/debugging/pix-for-windows
+See https://sites.google.com/a/chromium.org/dev/developers/how-tos/debugging-on-windows/graphics-debugging-in-visual-studio-2013
 
 
 References
