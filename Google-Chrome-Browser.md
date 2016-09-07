@@ -1,8 +1,7 @@
 Linux
 -----
 
-Google Chrome/Chromium does a lot of inter-process comunnication, so it is important to ensure that the renderer process is forked from the right parent and actually gets the LD_PRELOAD environment variable. There are some
-chrome options that help with this: `--temp-profile`, `--user-data-dir`, `--single-process`.
+Google Chrome/Chromium does a lot of inter-process communication, and by default the calls to GL are done in a "GPU process". The easiest way to make sure apitrace is able to intercept the calls is to use the `single-process` flag.
 
 This will trace GL:
 
@@ -10,6 +9,7 @@ This will trace GL:
         --api gl \
       chromium \
         --ignore-gpu-blacklist \
+        --single-process
         http://webglsamples.googlecode.com/hg/field/field.html
 
 This will trace EGL:
@@ -19,6 +19,7 @@ This will trace EGL:
       chromium \
         --use-gl=egl \
         --ignore-gpu-blacklist \
+        --single-process
         http://webglsamples.googlecode.com/hg/field/field.html
 
 Windows
