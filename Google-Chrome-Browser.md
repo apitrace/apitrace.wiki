@@ -1,7 +1,7 @@
 Linux
 -----
 
-Google Chrome/Chromium does a lot of inter-process communication, and by default the calls to GL are done in a "GPU process". The easiest way to make sure apitrace is able to intercept the calls is to use the `--single-process` flag.
+Google Chrome/Chromium does a lot of inter-process communication, and by default the calls to GL are done in a "GPU process".  The easiest way to make sure apitrace is able to intercept the calls is to use the `--single-process` flag.
 
 This will trace GL:
 
@@ -21,6 +21,9 @@ This will trace EGL:
         --ignore-gpu-blacklist \
         --single-process
         http://webglsamples.googlecode.com/hg/field/field.html
+
+Other useful options are `--temp-profile` and `--user-data-dir`.
+
 
 Windows
 -------
