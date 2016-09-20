@@ -5,10 +5,6 @@ To Do - Tracing
 * Consider using LZ4:
   * http://code.google.com/p/lz4/
 
-* Consider switching to standard Snappy framing format:
-  * http://code.google.com/p/snappy/issues/detail?id=34
-  * http://code.google.com/p/snappy/source/browse/trunk/framing_format.txt
-
 * Better multi-arch support on Windows/Linux -- allow one set of binaries to
   trace both 32/64 bits applications.
 
@@ -27,3 +23,4 @@ To Do - Tracing
 
 * Trace the internal GL calls done by GLU on Mac OS X & Windows.
   * Consider using [DYLD_INTERPOSE](http://www.opensource.apple.com/source/dyld/dyld-239.4/include/mach-o/dyld-interposing.h).
+  * https://github.com/apitrace/apitrace/tree/dyld-interpose
