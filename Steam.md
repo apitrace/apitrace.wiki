@@ -32,17 +32,17 @@ The Steam client uses a [LD_PRELOAD shared object](http://lists.freedesktop.org/
 
 First, it's a good idea to disable the Steam Overlay in the Steam client settings.  To do so:
 * start the Steam client
-* go to Steam > Settings > In-Game 
-* untick Enable the Steam Overlay while in-game
+* go to _Steam_ > _Settings_ > _In-Game_
+* untick _Enable the Steam Overlay while in-game_
 
 Because most games spawn `steam.exe` client to verify user has entitlement to run the game, which then spawns back the application main executable.  But if the Steam client is already running, it will just use the existing process, and apitrace DLLs will fail to inject.  So in order to trace correctly, it is imperative to terminate the Steam client (ie., right-click on the Steam icon on the notification area and chose Exit), immediately _before_ and _after_ tracing, to ensure that apitrace DLLs get injected, and then removed.
 
 You can try trace the executable directly, ie:
 
-   apitrace trace -a d3d9 foo.exe
+    apitrace trace -a d3d9 foo.exe
 
 but sometimes this doesn't work because the game will still swpan the steam.exe client.  In those cases the only solution is to do
 
-   apitrace trace -a d3d9 C:\Program Files (x86)\Steam\Steam.exe" --applaunch APP_ID
+    apitrace trace -a d3d9 C:\Program Files (x86)\Steam\Steam.exe" --applaunch APP_ID
 
-where APP_ID is the app id of the game, which can be discovered by right-clicking on the desktop launch icon, and looking at the URL, (e.g., if the URL is steam://rungameid/65900 then the app id is 65900 )
+where APP_ID is the app id of the game, which can be discovered by right-clicking on the desktop launch icon, and looking at the URL, (e.g., if the URL is `steam://rungameid/65900` then the app id is `65900` )
