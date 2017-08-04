@@ -10,11 +10,9 @@
 
   * https://www.microsoft.com/en-gb/download/details.aspx?id=13287
 
-* Older versions are only available as MSDN Subscriber Downloads:
+* Older versions are only available from My Visual Studio portal:
 
   * https://blogs.msdn.microsoft.com/chuckw/2012/08/21/directx-sdks-of-a-certain-age/
-  * _MSDN Subscriber Downloads_ > _Tools and Resources_ > _DirectX SDK and DDKs_
+  * https://my.visualstudio.com/Downloads?pid=497
 
 * Last to include D3DX and D3DX8 library: October 2004
-
-  * https://msdn.microsoft.com/en-US/subscriptions/downloads/#FileId=7070
