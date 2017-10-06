@@ -1,6 +1,7 @@
 * Latest DirectX headers are now in Windows SDK:
 
   * http://msdn.microsoft.com/en-gb/library/windows/desktop/ee663275.aspx
+  * https://blogs.msdn.microsoft.com/chuckw/2015/08/05/where-is-the-directx-sdk-2015-edition/
 
 * Last standalone DirectX SDK: Jun 2010
 
