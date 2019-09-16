@@ -28,6 +28,14 @@ The Steam client uses a [LD_PRELOAD shared object](http://lists.freedesktop.org/
   mechanism of using `LD_LIBRARY_PATH`, as described
   [here](https://github.com/apitrace/apitrace/blob/master/docs/USAGE.markdown#linux).
 
+Steam also has the ability to set "Launch Options" for each title:
+
+ * Right-click on the title and edit the properties
+
+ * "SET LAUNCH OPTIONS..."
+
+ * /path/to/apitrace-x32/apitrace trace -o /path/to/outfile.trace %command%"
+
 # Windows
 
 First, it's a good idea to disable the Steam Overlay in the Steam client settings.  To do so:
