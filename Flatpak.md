@@ -5,8 +5,8 @@ For this example, I'll use
  - with the executable binary called `unvanquished`
 
 ## Prepare
-You should create folder, shared between flatpak and the system, in my example I'll use
- `/home/okias/projects/collabora/flatpak_shared`.
+For this example, I'll create a folder shared between Flatpak and the system to ease the process of sharing traces.
+Let's call it `/home/okias/projects/collabora/flatpak_shared`.
 
 ## Enter the flatpak environment
 ```
@@ -14,7 +14,7 @@ flatpak run --filesystem=/home/okias/projects/collabora/flatpak_shared --command
 cd projects/collabora/flatpak_shared
 ```
 
-## Setup apitrace (only 1st time)
+## Setup apitrace (only the 1st time)
 ```
 git clone --depth 1 https://github.com/apitrace/apitrace
 cd apitrace
@@ -26,8 +26,8 @@ cd ..
 ## Record the game or application
 ```
 cd apitrace
-./apitrace trace -o my_game.trace unvanquished  # replace with your game binary name
-exit  # from the flatpak environment
+./apitrace trace -o my_game.trace unvanquished  # replace with your game's binary name
+exit  # leave the flatpak environment
 ```
 
-Now the trace file can be accessible trough regular filesystem from `/home/okias/projects/collabora/flatpak_shared` folder.
+Now the trace file can be accessible through the regular filesystem from the `/home/okias/projects/collabora/flatpak_shared` folder.
