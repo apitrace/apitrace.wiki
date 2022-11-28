@@ -8,8 +8,8 @@ This will trace GL:
         --api gl \
       chromium \
         --ignore-gpu-blacklist \
-        --single-process
-        http://webglsamples.googlecode.com/hg/field/field.html
+        --single-process \
+        https://webglsamples.org/field/field.html
 
 This will trace EGL:
 
@@ -18,8 +18,8 @@ This will trace EGL:
       chromium \
         --use-gl=egl \
         --ignore-gpu-blacklist \
-        --single-process
-        http://webglsamples.googlecode.com/hg/field/field.html
+        --single-process \
+        https://webglsamples.org/field/field.html
 
 Other useful options are `--temp-profile` and `--user-data-dir`.
 
