@@ -2,9 +2,6 @@ To Do - Tracing
 ===============
 
 
-* Consider using LZ4:
-  * http://code.google.com/p/lz4/
-
 * Better multi-arch support on Windows/Linux -- allow one set of binaries to
   trace both 32/64 bits applications.
 
