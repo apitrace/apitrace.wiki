@@ -4,7 +4,7 @@ Apitrace requires certain GCC versions (or newer) for more complete C++ support.
 
 ## Obtaining newer GCC
 
-For examples of how to obtain newer GCC on older Linux distros see the Dockerfiles in https://github.com/apitrace/apitrace/tree/master/ci/docker
+For examples of how to obtain newer GCC on older Linux distros see the Dockerfiles in https://github.com/apitrace/apitrace/tree/main/ci/docker
 
 ## Building with older GCC
 

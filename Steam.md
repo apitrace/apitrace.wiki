@@ -1,7 +1,7 @@
 # Linux
 
 * Build a 32bit version of apitrace as described in the [build
-  instructions](https://github.com/apitrace/apitrace/blob/master/docs/INSTALL.markdown#linux)
+  instructions](https://github.com/apitrace/apitrace/blob/main/docs/INSTALL.markdown#linux)
 
 * Ensure you have no instance of steam client running.
 
@@ -20,13 +20,13 @@
   `sh`/`bash` processes, but these messages are harmless and can be ignored.
 
 
-The Steam client uses a [LD_PRELOAD shared object](http://lists.freedesktop.org/archives/apitrace/2013-March/000575.html) to overlay information on top of the games.  With top of master, apitrace should no longer crash with the overlay, but it will not capture it out of the box neither:
+The Steam client uses a [LD_PRELOAD shared object](http://lists.freedesktop.org/archives/apitrace/2013-March/000575.html) to overlay information on top of the games.  With top of main, apitrace should no longer crash with the overlay, but it will not capture it out of the box neither:
 
 * To avoid the overlay completely, disable _Settings_ > _In-Game Settings_ > _Enable Steam Community In-Game_.
 
 * To capture the overlay rendering you must use the alternative injection
   mechanism of using `LD_LIBRARY_PATH`, as described
-  [here](https://github.com/apitrace/apitrace/blob/master/docs/USAGE.markdown#linux).
+  [here](https://github.com/apitrace/apitrace/blob/main/docs/USAGE.markdown#linux).
 
 Steam also has the ability to set "Launch Options" for each title:
 

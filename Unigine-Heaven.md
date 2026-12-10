@@ -6,4 +6,4 @@ Using `LD_PRELOAD` with Unigine Heaven results in a
 
 The only way to successfully trace Unigine Heaven is to add a symlink to `glxtrace.so` named
 `libGL.so.1` and use `LD_LIBRARY_PATH` as explained
-[here](https://github.com/apitrace/apitrace/blob/master/docs/USAGE.markdown#linux).
+[here](https://github.com/apitrace/apitrace/blob/main/docs/USAGE.markdown#linux).
